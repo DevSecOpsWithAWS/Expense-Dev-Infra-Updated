@@ -1,0 +1,1 @@
+{"Modules":[{"Key":"","Source":"","Dir":"."},{"Key":"vpc","Source":"git::https://github.com/DevSecOpsWithAWS/terraform-aws-vpc-module-updated.git?ref=main","Dir":".terraform/modules/vpc"}]}
